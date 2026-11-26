@@ -11,6 +11,7 @@ Todo el análisis numérico sale del CLI `chess_analyst`. Nunca estimes evaluaci
 
 - Ejecuta siempre desde la raíz del proyecto (`chess_analyst/`): `python -m chess_analyst <comando>`.
 - El jugador objetivo es `fjcorreaa` (definido en `config.json`; el color se detecta por los headers `White`/`Black`, sin distinguir mayúsculas).
+- **PGN nuevo = comparar primero.** Antes de agregar o analizar un PGN nuevo, ejecuta `import` (ver tabla) para no duplicar partidas. Una partida se identifica por su `game_id` (fecha + jugadores + jugadas), así que el mismo juego exportado dos veces se detecta aunque el archivo se llame distinto.
 - Los resultados van a `analysis/<game_id>.json`; el caché evita reanalizar si no cambian profundidad, jugador ni umbrales.
 
 ## Comandos
@@ -18,9 +19,11 @@ Todo el análisis numérico sale del CLI `chess_analyst`. Nunca estimes evaluaci
 | Comando | Para qué |
 |---|---|
 | `python -m chess_analyst doctor` | Verifica Stockfish, python-chess y config. Exit 1 si falta el motor. |
+| `python -m chess_analyst import <pgn> [--dry-run] [--remove-duplicates]` | **Primer paso con cualquier PGN nuevo.** Compara sus partidas con las ya existentes (otros PGN de `pgn/` y análisis hechos) por `game_id` y solo copia a `pgn/` las nuevas. Imprime `NUEVA` / `DUPLICADA <id> (ya está en …)`. Con un archivo que ya está en `pgn/`, solo informa; `--remove-duplicates` reescribe ese archivo sin las repetidas. |
 | `python -m chess_analyst analyze [pgn...] [--depth N] [--movetime S] [--force]` | Analiza archivos, carpetas o patrones (por defecto `pgn/`). Imprime `OK <ruta>` o `CACHE <ruta>` por partida. |
 | `python -m chess_analyst show <json\|carpeta> [--side player\|opponent\|both] [--min-class inaccuracy\|mistake\|blunder]` | Digest legible: precisión, fases, momentos críticos con mejor jugada, castigo y FEN. |
 | `python -m chess_analyst stats [json\|carpeta] [--top N] [--out archivo]` | JSON agregado del jugador (récord, fases, aperturas, reloj, patrones, momentos críticos). |
+| `python -m chess_analyst report-pdf --narrative <json>` | Genera el reporte PDF (gráficos + narrativa). Ver skill `chess-report`. Requiere Chrome o Edge. |
 | `python -m chess_analyst probe "<FEN>" [--moves "e4 e5"] [--multipv 3] [--depth N]` | Consulta de líneas candidatas en una posición concreta. |
 
 Si `doctor` falla por falta de Stockfish: `powershell -File scripts/install_stockfish.ps1`.

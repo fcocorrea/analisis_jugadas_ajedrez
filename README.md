@@ -21,7 +21,8 @@ Esto instala `python-chess`, descarga Stockfish (release oficial) en `%LOCALAPPD
 |---|---|
 | `/analizar` | Análisis + revisión del entrenador de cada partida nueva. |
 | `/partida <pgn>` | Revisión profunda de una partida. |
-| `/reporte` | `reports/reporte_<fecha>.md` con estilo de juego, fortalezas, puntos de mejora y plan de entrenamiento. |
+| `/importar <pgn>` | Agrega un PGN nuevo a `pgn/` comparándolo antes con lo existente: solo entran las partidas que no tenías. |
+| `/reporte` | `reports/reporte_<fecha>.pdf`: reporte con gráficos, tableros de las jugadas clave, estilo de juego, fortalezas, puntos de mejora y plan de entrenamiento. |
 
 Los agentes (`pgn-analyzer`, `chess-coach`, `chess-report-writer`) y las skills viven en `.claude/`. Si Claude Code ya estaba abierto al crearlos, reinícialo o ejecuta `/agents` para que los detecte.
 
@@ -30,11 +31,13 @@ Para probar sin tus partidas: `/analizar examples/ejemplo.pgn`.
 ## Uso directo del CLI
 
 ```powershell
+python -m chess_analyst import nuevo.pgn                 # agrega solo las partidas que no tenías
 python -m chess_analyst analyze pgn                      # todas las partidas de pgn/
 python -m chess_analyst analyze mi.pgn --depth 22 --force
 python -m chess_analyst show analysis --min-class mistake
 python -m chess_analyst stats --out reports/stats.json
 python -m chess_analyst probe "<FEN>" --multipv 3
+python -m chess_analyst report-pdf --narrative reports/reporte_<fecha>.narrative.json   # PDF (requiere Chrome o Edge)
 ```
 
 Cada partida genera `analysis/<game_id>.json` con la evaluación, clasificación (mejor, excelente, buena, imprecisión, error, error grave), precisión, ACPL, fase, etiquetas tácticas (`missed_mate`, `allowed_mate`, `loses_material`) y reloj si el PGN trae `[%clk]`. El esquema está en `.claude/skills/chess-analysis/references/json-schema.md`.

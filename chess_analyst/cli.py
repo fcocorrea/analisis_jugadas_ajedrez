@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import argparse
 import dataclasses
+import datetime
 import json
 import sys
 from pathlib import Path
@@ -11,10 +12,16 @@ import chess.engine
 
 from . import __version__
 from .analyzer import SCHEMA_VERSION, analyze_game, san_line
-from .config import ANALYSIS_DIR, CONFIG_PATH, PGN_DIR, Config, EngineConfig, load_config
+from .config import ANALYSIS_DIR, CONFIG_PATH, PGN_DIR, REPORTS_DIR, Config, EngineConfig, load_config
 from .digest import render_digest
 from .engine import EngineNotFoundError, build_limit, find_stockfish, open_engine
+from .library import plan_import, rewrite_without_duplicates, write_new_games
 from .pgn_io import collect_pgn_files, game_id, iter_games
+from .report_pdf import (
+    BrowserNotFoundError, NarrativeError, RenderError, ReportDataError, find_browser, load_narrative, parse_narrative,
+    render_report,
+)
+from .report_pdf.boards import ExampleError
 from .scoring import ERROR_CLASSES, MATE_SCORE, format_eval
 from .stats import aggregate, collect_analysis_files, load_analyses
 
@@ -73,6 +80,10 @@ def cmd_doctor(_: argparse.Namespace) -> int:
         board = chess.Board()
         info = engine.analyse(board, build_limit(cfg.engine))
         print(f"Prueba de análisis OK (posición inicial, prof. {info.get('depth')}).")
+    try:
+        print(f"Navegador para PDF: {find_browser()}")
+    except BrowserNotFoundError as error:
+        print(f"Navegador para PDF: NO ENCONTRADO (solo afecta a report-pdf)\n  {error}")
     return 0
 
 
@@ -131,6 +142,81 @@ def cmd_probe(args: argparse.Namespace) -> int:
         line = " ".join(san_line(board, info["pv"], args.length))
         print(f"{rank}. [{evaluation}] {line}")
     return 0
+
+
+def cmd_import(args: argparse.Namespace) -> int:
+    source = Path(args.pgn)
+    if not source.is_file():
+        _log(f"No existe: {source}")
+        return 1
+    dest = Path(args.dest)
+    plan = plan_import(source, dest, ANALYSIS_DIR)
+    for identifier in plan.new_ids:
+        print(f"NUEVA {identifier}")
+    for identifier, where in plan.duplicates:
+        print(f"DUPLICADA {identifier} (ya está en {where})")
+    _log(f"{source.name}: {len(plan.new_ids)} nuevas, {len(plan.duplicates)} duplicadas.")
+
+    if args.dry_run:
+        return 0
+    if plan.in_place:
+        if plan.duplicates and args.remove_duplicates:
+            if plan.new_games:
+                rewrite_without_duplicates(plan)
+                _log(f"{source.name} reescrito sin duplicados ({len(plan.new_games)} partidas).")
+            else:
+                _log(f"{source.name} no contiene nada nuevo; se deja intacto (puedes borrarlo).")
+        elif plan.duplicates:
+            _log("El archivo ya está en pgn/. Usa --remove-duplicates para quitar las repetidas de ese archivo.")
+        return 0
+    target = write_new_games(plan, dest)
+    if target:
+        print(f"OK {target}")
+    else:
+        _log("No hay partidas nuevas: no se copió nada a pgn/.")
+    return 0
+
+
+def _default_pdf_path(narrative_path: Path, report_date: str) -> Path:
+    suffix = ".narrative.json"
+    if narrative_path.name.endswith(suffix):
+        return narrative_path.with_name(narrative_path.name[: -len(suffix)] + ".pdf")
+    candidate = REPORTS_DIR / f"reporte_{report_date}.pdf"
+    counter = 2
+    while candidate.exists():
+        candidate = REPORTS_DIR / f"reporte_{report_date}_{counter}.pdf"
+        counter += 1
+    return candidate
+
+
+def cmd_report_pdf(args: argparse.Namespace) -> int:
+    cfg = load_config()
+    narrative_path = Path(args.narrative)
+    if args.narrative == "-":
+        if not args.validate_only:
+            raise ValueError("--narrative - (entrada estándar) solo se permite con --validate-only")
+        try:
+            narrative = parse_narrative(json.load(sys.stdin))
+        except json.JSONDecodeError as error:
+            raise NarrativeError([f"JSON inválido ({error})"]) from error
+    else:
+        narrative = load_narrative(narrative_path)
+    if args.validate_only:
+        print("OK narrativa válida")
+        return 0
+    paths = collect_analysis_files(args.analysis or [str(ANALYSIS_DIR)])
+    analyses = load_analyses(paths)
+    if not analyses:
+        _log("No hay análisis (JSON). Ejecuta 'analyze' primero.")
+        return 1
+    report_date = args.date or datetime.date.today().isoformat()
+    pdf_path = Path(args.out) if args.out else _default_pdf_path(narrative_path, report_date)
+    result = render_report(analyses, narrative, pdf_path, report_date, cfg.low_clock_seconds)
+    print(f"OK {result.pdf_path}")
+    problems = result.overflow_messages()
+    for message in problems:
+        _log(f"ERROR de maquetación: {message}")
+    return 1 if problems else 0
 
 
 def _read_analysis(path: str) -> dict:
@@ -196,6 +282,23 @@ def build_parser() -> argparse.ArgumentParser:
     show.add_argument("--min-class", choices=ERROR_CLASSES, default="inaccuracy")
     show.set_defaults(func=cmd_show)
 
+    import_cmd = sub.add_parser("import", help="Agrega un PGN nuevo a pgn/ omitiendo partidas ya existentes.")
+    import_cmd.add_argument("pgn", help="PGN nuevo (dentro o fuera de pgn/).")
+    import_cmd.add_argument("--dest", default=str(PGN_DIR), help="Carpeta de partidas (por defecto: pgn/).")
+    import_cmd.add_argument("--dry-run", action="store_true", help="Solo informa, no escribe nada.")
+    import_cmd.add_argument("--remove-duplicates", action="store_true",
+                            help="Si el PGN ya está en pgn/, reescribe ese archivo sin las partidas repetidas.")
+    import_cmd.set_defaults(func=cmd_import)
+
+    report = sub.add_parser("report-pdf", help="Genera el reporte PDF (gráficos + narrativa del entrenador).")
+    report.add_argument("analysis", nargs="*", help="JSON(s) o carpeta de análisis (por defecto: analysis/).")
+    report.add_argument("--narrative", required=True,
+                        help="JSON con la narrativa (ver skill chess-report); '-' lee stdin solo con --validate-only.")
+    report.add_argument("--out", help="Ruta del PDF (por defecto junto a la narrativa).")
+    report.add_argument("--date", help="Fecha del reporte AAAA-MM-DD (por defecto: hoy).")
+    report.add_argument("--validate-only", action="store_true", help="Solo valida la narrativa.")
+    report.set_defaults(func=cmd_report_pdf)
+
     stats = sub.add_parser("stats", help="Estadísticas agregadas del jugador (JSON).")
     stats.add_argument("analysis", nargs="*", help="JSON(s) o carpeta (por defecto: analysis/).")
     stats.add_argument("--top", type=int, default=10, help="Cantidad de momentos críticos.")
@@ -211,6 +314,7 @@ def main(argv: list[str] | None = None) -> int:
     args = build_parser().parse_args(argv)
     try:
         return args.func(args)
-    except (EngineNotFoundError, FileNotFoundError, ValueError) as error:
+    except (EngineNotFoundError, FileNotFoundError, ValueError, BrowserNotFoundError, RenderError,
+            NarrativeError, ReportDataError, ExampleError) as error:
         _log(f"ERROR: {error}")
         return 1
