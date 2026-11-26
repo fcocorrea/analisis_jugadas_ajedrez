@@ -1,0 +1,14 @@
+[Event "Partida de ejemplo 1"]
+[Site "?"]
+[Date "2026.01.10"]
+[Round "-"]
+[White "fjcorreaa"]
+[Black "rival_ejemplo"]
+[Result "0-1"]
+[WhiteElo "1500"]
+[BlackElo "1520"]
+[ECO "C57"]
+[Opening "Italian Game: Two Knights Defense, Fried Liver Attack"]
+[TimeControl "300+0"]
+
+1. e4 {[%clk 0:05:00]} e5 {[%clk 0:05:00]} 2. Nf3 {[%clk 0:04:57]} Nc6 {[%clk 0:04:58]} 3. Bc4 {[%clk 0:04:55]} Nf6 {[%clk 0:04:55]} 4. Ng5 {[%clk 0:04:50]} d5 {[%clk 0:04:52]} 5. exd5 {[%clk 0:04:48]} Nxd5 {[%clk 0:04:49]} 6. Nxf7 {[%clk 0:04:40]} Kxf7 {[%clk 0:04:45]} 7. Qf3+ {[%clk 0:04:35]} Ke6 {[%clk 0:04:40]} 8. Nc3 {[%clk 0:04:30]} Ncb4 {[%clk 0:04:30]} 9. O-O {[%clk 0:04:20]} c6 {[%clk 0:04:25]} 10. d4 {[%clk 0:04:10]} Kd7 {[%clk 0:04:20]} 11. a3 {[%clk 0:03:50]} Nxc3 {[%clk 0:04:15]} 12. bxc3 {[%clk 0:03:40]} Na6 {[%clk 0:04:10]} 13. Re1 {[%clk 0:03:30]} Nc7 {[%clk 0:04:05]} 14. dxe5 {[%clk 0:03:20]} Bd6 {[%clk 0:04:00]} 15. Bg5 {[%clk 0:03:05]} Qe8 {[%clk 0:03:50]} 16. Rad1 {[%clk 0:02:50]} 0-1

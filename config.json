@@ -1,0 +1,17 @@
+{
+  "player": "fjcorreaa",
+  "engine": {
+    "path": null,
+    "threads": 4,
+    "hash_mb": 256,
+    "depth": 18,
+    "movetime": null
+  },
+  "thresholds": {
+    "excellent": 2.0,
+    "inaccuracy": 5.0,
+    "mistake": 10.0,
+    "blunder": 15.0
+  },
+  "low_clock_seconds": 60
+}
