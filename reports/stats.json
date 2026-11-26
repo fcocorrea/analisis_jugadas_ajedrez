@@ -1,0 +1,1162 @@
+{
+ "player": "fjcorreaa",
+ "games_analyzed": 50,
+ "games_skipped_player_not_found": [],
+ "record": {
+  "wins": 22,
+  "draws": 1,
+  "losses": 27,
+  "unknown": 0
+ },
+ "score_percent": 45.0,
+ "overall": {
+  "moves": 1418,
+  "accuracy": 87.9,
+  "inaccuracies": 125,
+  "mistakes": 62,
+  "blunders": 110,
+  "severe_errors_per_100_moves": 12.1
+ },
+ "by_color": {
+  "white": {
+   "games": 30,
+   "record": {
+    "wins": 14,
+    "draws": 1,
+    "losses": 15,
+    "unknown": 0
+   },
+   "score_percent": 48.3,
+   "moves": 949,
+   "accuracy": 89.3,
+   "inaccuracies": 71,
+   "mistakes": 33,
+   "blunders": 66,
+   "severe_errors_per_100_moves": 10.4
+  },
+  "black": {
+   "games": 20,
+   "record": {
+    "wins": 8,
+    "draws": 0,
+    "losses": 12,
+    "unknown": 0
+   },
+   "score_percent": 40.0,
+   "moves": 469,
+   "accuracy": 85.1,
+   "inaccuracies": 54,
+   "mistakes": 29,
+   "blunders": 44,
+   "severe_errors_per_100_moves": 15.6
+  }
+ },
+ "by_phase": {
+  "opening": {
+   "moves": 551,
+   "accuracy": 86.0,
+   "inaccuracies": 74,
+   "mistakes": 27,
+   "blunders": 46,
+   "severe_errors_per_100_moves": 13.2
+  },
+  "middlegame": {
+   "moves": 473,
+   "accuracy": 86.4,
+   "inaccuracies": 33,
+   "mistakes": 23,
+   "blunders": 47,
+   "severe_errors_per_100_moves": 14.8
+  },
+  "endgame": {
+   "moves": 394,
+   "accuracy": 92.5,
+   "inaccuracies": 18,
+   "mistakes": 12,
+   "blunders": 17,
+   "severe_errors_per_100_moves": 7.4
+  }
+ },
+ "by_piece_moved": {
+  "bishop": {
+   "moves": 261,
+   "accuracy": 84.9,
+   "inaccuracies": 35,
+   "mistakes": 15,
+   "blunders": 24,
+   "severe_errors_per_100_moves": 14.9
+  },
+  "king": {
+   "moves": 169,
+   "accuracy": 93.9,
+   "inaccuracies": 9,
+   "mistakes": 5,
+   "blunders": 5,
+   "severe_errors_per_100_moves": 5.9
+  },
+  "knight": {
+   "moves": 266,
+   "accuracy": 87.4,
+   "inaccuracies": 17,
+   "mistakes": 14,
+   "blunders": 24,
+   "severe_errors_per_100_moves": 14.3
+  },
+  "pawn": {
+   "moves": 361,
+   "accuracy": 86.9,
+   "inaccuracies": 34,
+   "mistakes": 10,
+   "blunders": 34,
+   "severe_errors_per_100_moves": 12.2
+  },
+  "queen": {
+   "moves": 181,
+   "accuracy": 88.4,
+   "inaccuracies": 16,
+   "mistakes": 9,
+   "blunders": 11,
+   "severe_errors_per_100_moves": 11.0
+  },
+  "rook": {
+   "moves": 180,
+   "accuracy": 89.0,
+   "inaccuracies": 14,
+   "mistakes": 9,
+   "blunders": 12,
+   "severe_errors_per_100_moves": 11.7
+  }
+ },
+ "by_position_state": {
+  "advantage": {
+   "moves": 659,
+   "accuracy": 87.3,
+   "inaccuracies": 44,
+   "mistakes": 32,
+   "blunders": 66,
+   "severe_errors_per_100_moves": 14.9
+  },
+  "equal": {
+   "moves": 489,
+   "accuracy": 85.9,
+   "inaccuracies": 59,
+   "mistakes": 25,
+   "blunders": 38,
+   "severe_errors_per_100_moves": 12.9
+  },
+  "disadvantage": {
+   "moves": 270,
+   "accuracy": 93.0,
+   "inaccuracies": 22,
+   "mistakes": 5,
+   "blunders": 6,
+   "severe_errors_per_100_moves": 4.1
+  }
+ },
+ "tactical_flags": {
+  "allowed_mate": 19,
+  "loses_material": 45,
+  "missed_mate": 17
+ },
+ "time_management": {
+  "low_clock_threshold_seconds": 60.0,
+  "moves_with_clock": 0,
+  "severe_errors_per_100_moves_low_clock": null,
+  "severe_errors_per_100_moves_normal_clock": null,
+  "moves_low_clock": 0
+ },
+ "openings": [
+  {
+   "opening": "(sin dato)",
+   "games": 50,
+   "record": {
+    "wins": 22,
+    "draws": 1,
+    "losses": 27,
+    "unknown": 0
+   },
+   "score_percent": 45.0,
+   "accuracy": 87.9,
+   "opening_phase": {
+    "moves": 551,
+    "accuracy": 86.0,
+    "inaccuracies": 74,
+    "mistakes": 27,
+    "blunders": 46,
+    "severe_errors_per_100_moves": 13.2
+   }
+  }
+ ],
+ "blown_wins": [
+  {
+   "game_id": "2026-11-22_Cashibaraya_vs_fjcorreaa_20755ad5",
+   "max_win_percent": 100.0,
+   "result": "loss"
+  },
+  {
+   "game_id": "2026-11-22_fjcorreaa_vs_mohamedhamdi60_e51baea2",
+   "max_win_percent": 97.2,
+   "result": "loss"
+  },
+  {
+   "game_id": "2026-11-22_fjcorreaa_vs_Mwalid116_d3ab049f",
+   "max_win_percent": 87.8,
+   "result": "loss"
+  },
+  {
+   "game_id": "2026-11-22_fjcorreaa_vs_Troy-BOT_4b9fcaa3",
+   "max_win_percent": 88.6,
+   "result": "loss"
+  },
+  {
+   "game_id": "2026-11-22_fjcorreaa_vs_Troy-BOT_c7f70f3f",
+   "max_win_percent": 96.3,
+   "result": "loss"
+  },
+  {
+   "game_id": "2026-11-23_Ariandi969_vs_fjcorreaa_6322a2ac",
+   "max_win_percent": 100.0,
+   "result": "loss"
+  },
+  {
+   "game_id": "2026-11-23_fjcorreaa_vs_Scrabborn_353423cd",
+   "max_win_percent": 97.2,
+   "result": "loss"
+  },
+  {
+   "game_id": "2026-11-23_fjcorreaa_vs_vivi2777_032f1499",
+   "max_win_percent": 100.0,
+   "result": "loss"
+  },
+  {
+   "game_id": "2026-11-23_pley12489328_vs_fjcorreaa_828599a5",
+   "max_win_percent": 83.0,
+   "result": "loss"
+  },
+  {
+   "game_id": "2026-11-24_fjcorreaa_vs_scoots92_0def1b9d",
+   "max_win_percent": 98.5,
+   "result": "loss"
+  },
+  {
+   "game_id": "2026-11-25_anganararas_vs_fjcorreaa_19b063a3",
+   "max_win_percent": 88.7,
+   "result": "loss"
+  },
+  {
+   "game_id": "2026-11-25_chesulin_vs_fjcorreaa_f799d7fa",
+   "max_win_percent": 94.4,
+   "result": "loss"
+  },
+  {
+   "game_id": "2026-11-25_fjcorreaa_vs_Bicycleboy69_fbd33b38",
+   "max_win_percent": 100.0,
+   "result": "loss"
+  },
+  {
+   "game_id": "2026-11-25_fjcorreaa_vs_omrisadrens_dd29d583",
+   "max_win_percent": 95.5,
+   "result": "loss"
+  },
+  {
+   "game_id": "2026-11-25_HyikraSparrow_vs_fjcorreaa_0a52230d",
+   "max_win_percent": 100.0,
+   "result": "loss"
+  },
+  {
+   "game_id": "2026-11-25_Wvy3l_vs_fjcorreaa_402ece81",
+   "max_win_percent": 98.9,
+   "result": "loss"
+  }
+ ],
+ "saved_games": [
+  {
+   "game_id": "2026-11-23_fjcorreaa_vs_Troy-BOT_b1a38a9f",
+   "min_win_percent": 2.8,
+   "result": "draw"
+  },
+  {
+   "game_id": "2026-11-24_fjcorreaa_vs_gokio49_791cbe01",
+   "min_win_percent": 17.7,
+   "result": "win"
+  },
+  {
+   "game_id": "2026-11-26_regular_ayush_vs_fjcorreaa_12adf86c",
+   "min_win_percent": 2.6,
+   "result": "win"
+  }
+ ],
+ "games": [
+  {
+   "game_id": "2026-11-22_Cashibaraya_vs_fjcorreaa_20755ad5",
+   "date": "2026.11.22",
+   "color": "black",
+   "opponent": "Cashibaraya",
+   "opponent_elo": "435",
+   "result": "loss",
+   "opening": "(sin dato)",
+   "accuracy": 82.2,
+   "acpl": 76.1,
+   "inaccuracies": 4,
+   "mistakes": 5,
+   "blunders": 4
+  },
+  {
+   "game_id": "2026-11-22_fjcorreaa_vs_mohamedhamdi60_e51baea2",
+   "date": "2026.11.22",
+   "color": "white",
+   "opponent": "mohamedhamdi60",
+   "opponent_elo": "674",
+   "result": "loss",
+   "opening": "(sin dato)",
+   "accuracy": 73.2,
+   "acpl": 303.0,
+   "inaccuracies": 2,
+   "mistakes": 1,
+   "blunders": 7
+  },
+  {
+   "game_id": "2026-11-22_fjcorreaa_vs_Mwalid116_d3ab049f",
+   "date": "2026.11.22",
+   "color": "white",
+   "opponent": "Mwalid116",
+   "opponent_elo": "671",
+   "result": "loss",
+   "opening": "(sin dato)",
+   "accuracy": 86.1,
+   "acpl": 176.0,
+   "inaccuracies": 6,
+   "mistakes": 1,
+   "blunders": 5
+  },
+  {
+   "game_id": "2026-11-22_fjcorreaa_vs_Troy-BOT_3291b639",
+   "date": "2026.11.22",
+   "color": "white",
+   "opponent": "Troy-BOT",
+   "opponent_elo": "1300",
+   "result": "win",
+   "opening": "(sin dato)",
+   "accuracy": 90.1,
+   "acpl": 50.6,
+   "inaccuracies": 4,
+   "mistakes": 4,
+   "blunders": 4
+  },
+  {
+   "game_id": "2026-11-22_fjcorreaa_vs_Troy-BOT_3bdd6d51",
+   "date": "2026.11.22",
+   "color": "white",
+   "opponent": "Troy-BOT",
+   "opponent_elo": "1300",
+   "result": "win",
+   "opening": "(sin dato)",
+   "accuracy": 95.9,
+   "acpl": 120.3,
+   "inaccuracies": 6,
+   "mistakes": 0,
+   "blunders": 0
+  },
+  {
+   "game_id": "2026-11-22_fjcorreaa_vs_Troy-BOT_4b9fcaa3",
+   "date": "2026.11.22",
+   "color": "white",
+   "opponent": "Troy-BOT",
+   "opponent_elo": "1300",
+   "result": "loss",
+   "opening": "(sin dato)",
+   "accuracy": 72.2,
+   "acpl": 142.3,
+   "inaccuracies": 5,
+   "mistakes": 1,
+   "blunders": 9
+  },
+  {
+   "game_id": "2026-11-22_fjcorreaa_vs_Troy-BOT_510d2d22",
+   "date": "2026.11.22",
+   "color": "white",
+   "opponent": "Troy-BOT",
+   "opponent_elo": "1300",
+   "result": "loss",
+   "opening": "(sin dato)",
+   "accuracy": 93.8,
+   "acpl": 89.9,
+   "inaccuracies": 3,
+   "mistakes": 1,
+   "blunders": 2
+  },
+  {
+   "game_id": "2026-11-22_fjcorreaa_vs_Troy-BOT_6255c1b2",
+   "date": "2026.11.22",
+   "color": "white",
+   "opponent": "Troy-BOT",
+   "opponent_elo": "1300",
+   "result": "win",
+   "opening": "(sin dato)",
+   "accuracy": 91.6,
+   "acpl": 167.4,
+   "inaccuracies": 0,
+   "mistakes": 1,
+   "blunders": 4
+  },
+  {
+   "game_id": "2026-11-22_fjcorreaa_vs_Troy-BOT_c7f70f3f",
+   "date": "2026.11.22",
+   "color": "white",
+   "opponent": "Troy-BOT",
+   "opponent_elo": "1300",
+   "result": "loss",
+   "opening": "(sin dato)",
+   "accuracy": 89.3,
+   "acpl": 116.9,
+   "inaccuracies": 2,
+   "mistakes": 1,
+   "blunders": 1
+  },
+  {
+   "game_id": "2026-11-22_fjcorreaa_vs_Troy-BOT_e3add887",
+   "date": "2026.11.22",
+   "color": "white",
+   "opponent": "Troy-BOT",
+   "opponent_elo": "1300",
+   "result": "loss",
+   "opening": "(sin dato)",
+   "accuracy": 79.3,
+   "acpl": 190.0,
+   "inaccuracies": 3,
+   "mistakes": 3,
+   "blunders": 4
+  },
+  {
+   "game_id": "2026-11-23_Ariandi969_vs_fjcorreaa_6322a2ac",
+   "date": "2026.11.23",
+   "color": "black",
+   "opponent": "Ariandi969",
+   "opponent_elo": "401",
+   "result": "loss",
+   "opening": "(sin dato)",
+   "accuracy": 89.7,
+   "acpl": 65.7,
+   "inaccuracies": 4,
+   "mistakes": 0,
+   "blunders": 3
+  },
+  {
+   "game_id": "2026-11-23_Bizance26100_vs_fjcorreaa_0187501b",
+   "date": "2026.11.23",
+   "color": "black",
+   "opponent": "Bizance26100",
+   "opponent_elo": "379",
+   "result": "win",
+   "opening": "(sin dato)",
+   "accuracy": 92.8,
+   "acpl": 135.2,
+   "inaccuracies": 2,
+   "mistakes": 0,
+   "blunders": 0
+  },
+  {
+   "game_id": "2026-11-23_danukumara_vs_fjcorreaa_c30e9a0b",
+   "date": "2026.11.23",
+   "color": "black",
+   "opponent": "danukumara",
+   "opponent_elo": "639",
+   "result": "loss",
+   "opening": "(sin dato)",
+   "accuracy": 91.8,
+   "acpl": 24.2,
+   "inaccuracies": 1,
+   "mistakes": 0,
+   "blunders": 0
+  },
+  {
+   "game_id": "2026-11-23_Eli_Rob22_vs_fjcorreaa_34bb9301",
+   "date": "2026.11.23",
+   "color": "black",
+   "opponent": "Eli_Rob22",
+   "opponent_elo": "378",
+   "result": "win",
+   "opening": "(sin dato)",
+   "accuracy": 89.1,
+   "acpl": 55.1,
+   "inaccuracies": 1,
+   "mistakes": 1,
+   "blunders": 1
+  },
+  {
+   "game_id": "2026-11-23_fjcorreaa_vs_bappu11_f35b08c0",
+   "date": "2026.11.23",
+   "color": "white",
+   "opponent": "bappu11",
+   "opponent_elo": "413",
+   "result": "win",
+   "opening": "(sin dato)",
+   "accuracy": 86.4,
+   "acpl": 84.4,
+   "inaccuracies": 0,
+   "mistakes": 2,
+   "blunders": 1
+  },
+  {
+   "game_id": "2026-11-23_fjcorreaa_vs_DimWitt08_58327317",
+   "date": "2026.11.23",
+   "color": "white",
+   "opponent": "DimWitt08",
+   "opponent_elo": "387",
+   "result": "win",
+   "opening": "(sin dato)",
+   "accuracy": 93.4,
+   "acpl": 38.4,
+   "inaccuracies": 2,
+   "mistakes": 0,
+   "blunders": 1
+  },
+  {
+   "game_id": "2026-11-23_fjcorreaa_vs_Giatkd74_469d46bc",
+   "date": "2026.11.23",
+   "color": "white",
+   "opponent": "Giatkd74",
+   "opponent_elo": "412",
+   "result": "win",
+   "opening": "(sin dato)",
+   "accuracy": 97.3,
+   "acpl": 13.7,
+   "inaccuracies": 0,
+   "mistakes": 1,
+   "blunders": 0
+  },
+  {
+   "game_id": "2026-11-23_fjcorreaa_vs_nananayya_80cf78a7",
+   "date": "2026.11.23",
+   "color": "white",
+   "opponent": "nananayya",
+   "opponent_elo": "427",
+   "result": "loss",
+   "opening": "(sin dato)",
+   "accuracy": 80.4,
+   "acpl": 245.5,
+   "inaccuracies": 0,
+   "mistakes": 2,
+   "blunders": 2
+  },
+  {
+   "game_id": "2026-11-23_fjcorreaa_vs_Scrabborn_353423cd",
+   "date": "2026.11.23",
+   "color": "white",
+   "opponent": "Scrabborn",
+   "opponent_elo": "630",
+   "result": "loss",
+   "opening": "(sin dato)",
+   "accuracy": 92.6,
+   "acpl": 81.6,
+   "inaccuracies": 1,
+   "mistakes": 0,
+   "blunders": 3
+  },
+  {
+   "game_id": "2026-11-23_fjcorreaa_vs_tendondul_8e60f1ba",
+   "date": "2026.11.23",
+   "color": "white",
+   "opponent": "tendondul",
+   "opponent_elo": "587",
+   "result": "win",
+   "opening": "(sin dato)",
+   "accuracy": 99.0,
+   "acpl": 17.4,
+   "inaccuracies": 0,
+   "mistakes": 0,
+   "blunders": 0
+  },
+  {
+   "game_id": "2026-11-23_fjcorreaa_vs_Troy-BOT_b1a38a9f",
+   "date": "2026.11.23",
+   "color": "white",
+   "opponent": "Troy-BOT",
+   "opponent_elo": "1300",
+   "result": "draw",
+   "opening": "(sin dato)",
+   "accuracy": 89.8,
+   "acpl": 51.5,
+   "inaccuracies": 5,
+   "mistakes": 2,
+   "blunders": 2
+  },
+  {
+   "game_id": "2026-11-23_fjcorreaa_vs_vivi2777_032f1499",
+   "date": "2026.11.23",
+   "color": "white",
+   "opponent": "vivi2777",
+   "opponent_elo": "427",
+   "result": "loss",
+   "opening": "(sin dato)",
+   "accuracy": 87.7,
+   "acpl": 106.8,
+   "inaccuracies": 6,
+   "mistakes": 3,
+   "blunders": 2
+  },
+  {
+   "game_id": "2026-11-23_fjcorreaa_vs_XymTricks_5340a9c4",
+   "date": "2026.11.23",
+   "color": "white",
+   "opponent": "XymTricks",
+   "opponent_elo": "374",
+   "result": "win",
+   "opening": "(sin dato)",
+   "accuracy": 95.4,
+   "acpl": 13.3,
+   "inaccuracies": 1,
+   "mistakes": 0,
+   "blunders": 0
+  },
+  {
+   "game_id": "2026-11-23_mohmed21md_vs_fjcorreaa_2f4581d0",
+   "date": "2026.11.23",
+   "color": "black",
+   "opponent": "mohmed21md",
+   "opponent_elo": "452",
+   "result": "loss",
+   "opening": "(sin dato)",
+   "accuracy": 78.1,
+   "acpl": 156.4,
+   "inaccuracies": 0,
+   "mistakes": 0,
+   "blunders": 2
+  },
+  {
+   "game_id": "2026-11-23_PlakoPlatre_vs_fjcorreaa_8a389840",
+   "date": "2026.11.23",
+   "color": "black",
+   "opponent": "PlakoPlatre",
+   "opponent_elo": "411",
+   "result": "win",
+   "opening": "(sin dato)",
+   "accuracy": 93.8,
+   "acpl": 45.3,
+   "inaccuracies": 5,
+   "mistakes": 0,
+   "blunders": 0
+  },
+  {
+   "game_id": "2026-11-23_pley12489328_vs_fjcorreaa_828599a5",
+   "date": "2026.11.23",
+   "color": "black",
+   "opponent": "pley12489328",
+   "opponent_elo": "431",
+   "result": "loss",
+   "opening": "(sin dato)",
+   "accuracy": 72.2,
+   "acpl": 158.1,
+   "inaccuracies": 4,
+   "mistakes": 1,
+   "blunders": 5
+  },
+  {
+   "game_id": "2026-11-23_sundevildogg_vs_fjcorreaa_507b3f32",
+   "date": "2026.11.23",
+   "color": "black",
+   "opponent": "sundevildogg",
+   "opponent_elo": "431",
+   "result": "loss",
+   "opening": "(sin dato)",
+   "accuracy": 79.7,
+   "acpl": 183.9,
+   "inaccuracies": 6,
+   "mistakes": 1,
+   "blunders": 2
+  },
+  {
+   "game_id": "2026-11-23_vinideadbody_vs_fjcorreaa_9a0ae45c",
+   "date": "2026.11.23",
+   "color": "black",
+   "opponent": "vinideadbody",
+   "opponent_elo": "613",
+   "result": "win",
+   "opening": "(sin dato)",
+   "accuracy": 90.8,
+   "acpl": 45.6,
+   "inaccuracies": 1,
+   "mistakes": 1,
+   "blunders": 0
+  },
+  {
+   "game_id": "2026-11-23_winkerthinker_vs_fjcorreaa_310b0d9c",
+   "date": "2026.11.23",
+   "color": "black",
+   "opponent": "winkerthinker",
+   "opponent_elo": "638",
+   "result": "loss",
+   "opening": "(sin dato)",
+   "accuracy": 77.7,
+   "acpl": 185.7,
+   "inaccuracies": 2,
+   "mistakes": 0,
+   "blunders": 5
+  },
+  {
+   "game_id": "2026-11-24_fjcorreaa_vs_DanielD1717_5edc9302",
+   "date": "2026.11.24",
+   "color": "white",
+   "opponent": "DanielD1717",
+   "opponent_elo": "391",
+   "result": "win",
+   "opening": "(sin dato)",
+   "accuracy": 93.9,
+   "acpl": 161.2,
+   "inaccuracies": 3,
+   "mistakes": 1,
+   "blunders": 0
+  },
+  {
+   "game_id": "2026-11-24_fjcorreaa_vs_gokio49_791cbe01",
+   "date": "2026.11.24",
+   "color": "white",
+   "opponent": "gokio49",
+   "opponent_elo": "418",
+   "result": "win",
+   "opening": "(sin dato)",
+   "accuracy": 89.2,
+   "acpl": 33.8,
+   "inaccuracies": 3,
+   "mistakes": 0,
+   "blunders": 1
+  },
+  {
+   "game_id": "2026-11-24_fjcorreaa_vs_scoots92_0def1b9d",
+   "date": "2026.11.24",
+   "color": "white",
+   "opponent": "scoots92",
+   "opponent_elo": "416",
+   "result": "loss",
+   "opening": "(sin dato)",
+   "accuracy": 86.3,
+   "acpl": 104.8,
+   "inaccuracies": 1,
+   "mistakes": 0,
+   "blunders": 2
+  },
+  {
+   "game_id": "2026-11-25_anganararas_vs_fjcorreaa_19b063a3",
+   "date": "2026.11.25",
+   "color": "black",
+   "opponent": "anganararas",
+   "opponent_elo": "412",
+   "result": "loss",
+   "opening": "(sin dato)",
+   "accuracy": 80.7,
+   "acpl": 97.4,
+   "inaccuracies": 5,
+   "mistakes": 3,
+   "blunders": 6
+  },
+  {
+   "game_id": "2026-11-25_chesulin_vs_fjcorreaa_f799d7fa",
+   "date": "2026.11.25",
+   "color": "black",
+   "opponent": "chesulin",
+   "opponent_elo": "412",
+   "result": "loss",
+   "opening": "(sin dato)",
+   "accuracy": 85.4,
+   "acpl": 102.0,
+   "inaccuracies": 2,
+   "mistakes": 2,
+   "blunders": 2
+  },
+  {
+   "game_id": "2026-11-25_fjcorreaa_vs_Bicycleboy69_fbd33b38",
+   "date": "2026.11.25",
+   "color": "white",
+   "opponent": "Bicycleboy69",
+   "opponent_elo": "424",
+   "result": "loss",
+   "opening": "(sin dato)",
+   "accuracy": 87.8,
+   "acpl": 47.3,
+   "inaccuracies": 3,
+   "mistakes": 3,
+   "blunders": 2
+  },
+  {
+   "game_id": "2026-11-25_fjcorreaa_vs_ItsAlexzzz_0bb68f6f",
+   "date": "2026.11.25",
+   "color": "white",
+   "opponent": "ItsAlexzzz",
+   "opponent_elo": "357",
+   "result": "win",
+   "opening": "(sin dato)",
+   "accuracy": 85.4,
+   "acpl": 144.3,
+   "inaccuracies": 2,
+   "mistakes": 2,
+   "blunders": 2
+  },
+  {
+   "game_id": "2026-11-25_fjcorreaa_vs_MalaMyysz_2f9ed5a8",
+   "date": "2026.11.25",
+   "color": "white",
+   "opponent": "MalaMyysz",
+   "opponent_elo": "416",
+   "result": "win",
+   "opening": "(sin dato)",
+   "accuracy": 92.6,
+   "acpl": 89.7,
+   "inaccuracies": 0,
+   "mistakes": 1,
+   "blunders": 1
+  },
+  {
+   "game_id": "2026-11-25_fjcorreaa_vs_Marko-BOT_06b2ff30",
+   "date": "2026.11.25",
+   "color": "white",
+   "opponent": "Marko-BOT",
+   "opponent_elo": "300",
+   "result": "win",
+   "opening": "(sin dato)",
+   "accuracy": 98.2,
+   "acpl": 65.8,
+   "inaccuracies": 1,
+   "mistakes": 0,
+   "blunders": 0
+  },
+  {
+   "game_id": "2026-11-25_fjcorreaa_vs_omrisadrens_dd29d583",
+   "date": "2026.11.25",
+   "color": "white",
+   "opponent": "omrisadrens",
+   "opponent_elo": "443",
+   "result": "loss",
+   "opening": "(sin dato)",
+   "accuracy": 79.5,
+   "acpl": 138.8,
+   "inaccuracies": 4,
+   "mistakes": 1,
+   "blunders": 3
+  },
+  {
+   "game_id": "2026-11-25_fjcorreaa_vs_TiMafra_002a1674",
+   "date": "2026.11.25",
+   "color": "white",
+   "opponent": "TiMafra",
+   "opponent_elo": "458",
+   "result": "loss",
+   "opening": "(sin dato)",
+   "accuracy": 82.0,
+   "acpl": 88.6,
+   "inaccuracies": 4,
+   "mistakes": 0,
+   "blunders": 6
+  },
+  {
+   "game_id": "2026-11-25_fjcorreaa_vs_Troy-BOT_d538ee73",
+   "date": "2026.11.25",
+   "color": "white",
+   "opponent": "Troy-BOT",
+   "opponent_elo": "1300",
+   "result": "loss",
+   "opening": "(sin dato)",
+   "accuracy": 91.4,
+   "acpl": 103.1,
+   "inaccuracies": 1,
+   "mistakes": 1,
+   "blunders": 1
+  },
+  {
+   "game_id": "2026-11-25_fjcorreaa_vs_vasilevasilevasi_e92af56d",
+   "date": "2026.11.25",
+   "color": "white",
+   "opponent": "vasilevasilevasi",
+   "opponent_elo": "402",
+   "result": "win",
+   "opening": "(sin dato)",
+   "accuracy": 96.0,
+   "acpl": 12.6,
+   "inaccuracies": 1,
+   "mistakes": 0,
+   "blunders": 0
+  },
+  {
+   "game_id": "2026-11-25_HoboHonkers_vs_fjcorreaa_0dab45ce",
+   "date": "2026.11.25",
+   "color": "black",
+   "opponent": "HoboHonkers",
+   "opponent_elo": "405",
+   "result": "win",
+   "opening": "(sin dato)",
+   "accuracy": 81.8,
+   "acpl": 80.3,
+   "inaccuracies": 0,
+   "mistakes": 4,
+   "blunders": 2
+  },
+  {
+   "game_id": "2026-11-25_HyikraSparrow_vs_fjcorreaa_0a52230d",
+   "date": "2026.11.25",
+   "color": "black",
+   "opponent": "HyikraSparrow",
+   "opponent_elo": "463",
+   "result": "loss",
+   "opening": "(sin dato)",
+   "accuracy": 93.2,
+   "acpl": 126.1,
+   "inaccuracies": 2,
+   "mistakes": 1,
+   "blunders": 1
+  },
+  {
+   "game_id": "2026-11-25_VAMPIRONIX_vs_fjcorreaa_bd89f4ef",
+   "date": "2026.11.25",
+   "color": "black",
+   "opponent": "VAMPIRONIX",
+   "opponent_elo": "427",
+   "result": "win",
+   "opening": "(sin dato)",
+   "accuracy": 95.3,
+   "acpl": 21.8,
+   "inaccuracies": 2,
+   "mistakes": 0,
+   "blunders": 0
+  },
+  {
+   "game_id": "2026-11-25_Wvy3l_vs_fjcorreaa_402ece81",
+   "date": "2026.11.25",
+   "color": "black",
+   "opponent": "Wvy3l",
+   "opponent_elo": "413",
+   "result": "loss",
+   "opening": "(sin dato)",
+   "accuracy": 76.8,
+   "acpl": 123.7,
+   "inaccuracies": 4,
+   "mistakes": 6,
+   "blunders": 6
+  },
+  {
+   "game_id": "2026-11-26_fjcorreaa_vs_aldonas99_192f7713",
+   "date": "2026.11.26",
+   "color": "white",
+   "opponent": "aldonas99",
+   "opponent_elo": "404",
+   "result": "loss",
+   "opening": "(sin dato)",
+   "accuracy": 92.6,
+   "acpl": 80.3,
+   "inaccuracies": 2,
+   "mistakes": 1,
+   "blunders": 1
+  },
+  {
+   "game_id": "2026-11-26_Omar-Syria-999_vs_fjcorreaa_52c52767",
+   "date": "2026.11.26",
+   "color": "black",
+   "opponent": "Omar-Syria-999",
+   "opponent_elo": "406",
+   "result": "win",
+   "opening": "(sin dato)",
+   "accuracy": 83.9,
+   "acpl": 69.1,
+   "inaccuracies": 6,
+   "mistakes": 3,
+   "blunders": 1
+  },
+  {
+   "game_id": "2026-11-26_regular_ayush_vs_fjcorreaa_12adf86c",
+   "date": "2026.11.26",
+   "color": "black",
+   "opponent": "regular_ayush",
+   "opponent_elo": "371",
+   "result": "win",
+   "opening": "(sin dato)",
+   "accuracy": 84.5,
+   "acpl": 124.5,
+   "inaccuracies": 2,
+   "mistakes": 1,
+   "blunders": 3
+  },
+  {
+   "game_id": "2026-11-26_Viluxz_vs_fjcorreaa_f0fc0756",
+   "date": "2026.11.26",
+   "color": "black",
+   "opponent": "Viluxz",
+   "opponent_elo": "397",
+   "result": "loss",
+   "opening": "(sin dato)",
+   "accuracy": 90.2,
+   "acpl": 78.4,
+   "inaccuracies": 1,
+   "mistakes": 0,
+   "blunders": 1
+  }
+ ],
+ "critical_moments": [
+  {
+   "game_id": "2026-11-24_fjcorreaa_vs_scoots92_0def1b9d",
+   "ply": 37,
+   "move_number": 19,
+   "color": "white",
+   "san": "exf5",
+   "best_san": "Bf3",
+   "win_loss": 98.5,
+   "eval_before": "+11.30",
+   "eval_after": "#-1",
+   "phase": "middlegame",
+   "piece": "pawn",
+   "flags": [
+    "allowed_mate"
+   ],
+   "fen_before": "r3k1r1/1p3pqp/n7/p4p2/1p2PB2/3P4/PP2BPPP/R1Q1R1K1 w q - 2 19"
+  },
+  {
+   "game_id": "2026-11-23_fjcorreaa_vs_Scrabborn_353423cd",
+   "ply": 17,
+   "move_number": 9,
+   "color": "white",
+   "san": "exd5",
+   "best_san": "Qxg7",
+   "win_loss": 90.1,
+   "eval_before": "+9.63",
+   "eval_after": "-6.99",
+   "phase": "opening",
+   "piece": "pawn",
+   "flags": [
+    "loses_material"
+   ],
+   "fen_before": "r1bqk2r/ppp2ppp/8/3pp3/2BbP1Q1/2NP4/PPP2PPP/R1B2RK1 w kq - 0 9"
+  },
+  {
+   "game_id": "2026-11-22_fjcorreaa_vs_mohamedhamdi60_e51baea2",
+   "ply": 47,
+   "move_number": 24,
+   "color": "white",
+   "san": "Kb4",
+   "best_san": "dxc5",
+   "win_loss": 89.6,
+   "eval_before": "+5.92",
+   "eval_after": "-16.22",
+   "phase": "middlegame",
+   "piece": "king",
+   "flags": [
+    "loses_material"
+   ],
+   "fen_before": "8/p2pk2p/5p2/1pn1p3/3PQ3/PKP1b3/1P5q/RN6 w - - 3 24"
+  },
+  {
+   "game_id": "2026-11-22_Cashibaraya_vs_fjcorreaa_20755ad5",
+   "ply": 70,
+   "move_number": 35,
+   "color": "black",
+   "san": "h5",
+   "best_san": "Kg8",
+   "win_loss": 86.9,
+   "eval_before": "-5.14",
+   "eval_after": "#4",
+   "phase": "endgame",
+   "piece": "pawn",
+   "flags": [
+    "allowed_mate"
+   ],
+   "fen_before": "4rk2/1r3p2/1p1R1P1p/2p5/p1b2B2/P7/2P1p2P/4R2K b - - 1 35"
+  },
+  {
+   "game_id": "2026-11-22_fjcorreaa_vs_Troy-BOT_c7f70f3f",
+   "ply": 35,
+   "move_number": 18,
+   "color": "white",
+   "san": "Bxf6+",
+   "best_san": "Re6",
+   "win_loss": 76.8,
+   "eval_before": "+8.84",
+   "eval_after": "-3.86",
+   "phase": "middlegame",
+   "piece": "bishop",
+   "flags": [
+    "loses_material"
+   ],
+   "fen_before": "r2q1b1r/2p3k1/2p2p1p/p5p1/8/2BP1Q2/PPP2PPP/R3R1K1 w - - 6 18"
+  },
+  {
+   "game_id": "2026-11-25_fjcorreaa_vs_omrisadrens_dd29d583",
+   "ply": 33,
+   "move_number": 17,
+   "color": "white",
+   "san": "Rxd4",
+   "best_san": "Nf4",
+   "win_loss": 75.6,
+   "eval_before": "+7.53",
+   "eval_after": "-4.03",
+   "phase": "middlegame",
+   "piece": "rook",
+   "flags": [
+    "loses_material"
+   ],
+   "fen_before": "r2q1rk1/2pb1p2/p1np2p1/1p1N2Nn/3pP2Q/1B6/PPP2PPP/3R1RK1 w - - 0 17"
+  },
+  {
+   "game_id": "2026-11-23_fjcorreaa_vs_vivi2777_032f1499",
+   "ply": 37,
+   "move_number": 19,
+   "color": "white",
+   "san": "Qxe7+",
+   "best_san": "Be6+",
+   "win_loss": 70.8,
+   "eval_before": "+12.98",
+   "eval_after": "-2.51",
+   "phase": "middlegame",
+   "piece": "queen",
+   "flags": [
+    "loses_material"
+   ],
+   "fen_before": "r6r/pppkqQ1p/5p2/6p1/1nB5/2Nb2B1/PP3PPP/R5K1 w - - 0 19"
+  },
+  {
+   "game_id": "2026-11-22_fjcorreaa_vs_Mwalid116_d3ab049f",
+   "ply": 63,
+   "move_number": 32,
+   "color": "white",
+   "san": "f3",
+   "best_san": "c3",
+   "win_loss": 68.6,
+   "eval_before": "+4.97",
+   "eval_after": "-4.19",
+   "phase": "endgame",
+   "piece": "pawn",
+   "flags": [],
+   "fen_before": "8/p7/1p6/2p2kp1/6p1/P2PK3/1PP2P2/8 w - - 5 32"
+  },
+  {
+   "game_id": "2026-11-22_fjcorreaa_vs_mohamedhamdi60_e51baea2",
+   "ply": 23,
+   "move_number": 12,
+   "color": "white",
+   "san": "Qxc7",
+   "best_san": "Nf3",
+   "win_loss": 62.6,
+   "eval_before": "+6.85",
+   "eval_after": "-2.30",
+   "phase": "middlegame",
+   "piece": "queen",
+   "flags": [],
+   "fen_before": "rnQ5/p1ppk1pp/5p2/1p2p3/4q3/P1P4P/1P1P1bP1/RNBK2NR w - - 0 12"
+  },
+  {
+   "game_id": "2026-11-25_anganararas_vs_fjcorreaa_19b063a3",
+   "ply": 82,
+   "move_number": 41,
+   "color": "black",
+   "san": "Rf6",
+   "best_san": "Rg2+",
+   "win_loss": 62.0,
+   "eval_before": "-3.25",
+   "eval_after": "+4.76",
+   "phase": "endgame",
+   "piece": "rook",
+   "flags": [],
+   "fen_before": "5k2/5ppp/6r1/2P1N3/5P1P/8/2PK4/8 b - - 2 41"
+  }
+ ],
+ "error_classes": [
+  "inaccuracy",
+  "mistake",
+  "blunder"
+ ]
+}

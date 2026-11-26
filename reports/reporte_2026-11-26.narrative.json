@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "summary": {
+    "strength": {
+      "title": "No te derrumbas cuando vas perdiendo",
+      "text": "Con desventaja cometes solo 4,1 errores graves por 100 jugadas y salvaste 3 partidas perdidas. Una la ganaste tras caer al 2,6 % de probabilidad de ganar."
+    },
+    "weakness": {
+      "title": "Se te escapan las partidas ganadas",
+      "text": "En 16 de tus 27 derrotas llegaste a ≥ 80 % de probabilidad de ganar; 7 de ellas se perdieron por tiempo. Con ventaja cometes 14,9 errores graves por 100 jugadas."
+    },
+    "priority": {
+      "title": "Mirar la amenaza del rival antes de cada jugada",
+      "text": "19 jugadas permitieron mate y 45 perdieron material. Si vas ganando: simplifica y juega rápido lo sencillo."
+    }
+  },
+  "scope_note": "Tienes dos ratings distintos en Chess.com: el de 5 minutos (397–438) pesa en dos tercios de la muestra; el de 10 minutos y los bots rondan los 650.",
+  "phase_note": "El final \"bueno\" (7,4) sale de los bots, donde casi siempre es dama contra rey solo. Contra humanos, el final es tu peor fase.",
+  "state_note": "Juegas mejor perdiendo que ganando. Con ventaja aflojas: cuelgas piezas, cambias damas a destiempo o dejas pasar un mate.",
+  "style_notes": [
+    "Tus errores son tácticos, no de planes: 19 jugadas permitieron mate, 45 perdieron material y en 17 no viste un mate propio.",
+    "Con negras rindes menos: 15,6 errores graves por 100 jugadas contra 10,4 con blancas.",
+    "Las piezas menores fallan más: alfil y caballo concentran la tasa más alta; el rey, la más baja.",
+    "Contra humanos, la torre es la pieza que más falla (17,0 por 100 jugadas, sobre 100 jugadas: muestra pequeña)."
+  ],
+  "strengths": [
+    {"value": "4,1", "label": "errores graves / 100", "text": "Resistes con desventaja. Precisión de 93,0 en posiciones difíciles, contra 12,9 errores graves en las igualadas."},
+    {"value": "3", "label": "partidas salvadas", "text": "Remontadas reales: ganaste a regular_ayush desde 2,6 %, a gokio49 desde 17,7 % y sacaste tablas a Troy-BOT desde 2,8 %."},
+    {"value": "99,0", "label": "precisión vs. tendondul", "text": "Sabes jugar limpio: sin imprecisiones y mate en 14 jugadas. También 97,3 vs. Giatkd74 y 98,2 vs. Marko-BOT."},
+    {"value": "3-1-5", "label": "vs. Troy-BOT (Elo 1300)", "text": "Compites hacia arriba: un bot unos 650 puntos más fuerte que tu rating, con 3 victorias y 1 tablas en 9 partidas."},
+    {"value": "5,9", "label": "errores graves / 100 (rey)", "text": "Rey seguro: es la pieza con la tasa más baja de errores y 93,9 de precisión."},
+    {"value": "3,6", "label": "errores graves / 100 en apertura", "text": "1.e4 sin 1…e5: en 7 partidas sales muy bien de la apertura (92,7 de precisión) y puntúas 57,1 %."}
+  ],
+  "comeback_note": "Cuando la posición ya está muy perdida, la curva se aplana y la tasa de errores baja algo sin que juegues mejor. Aun así, las tres partidas salvadas confirman que buscas la defensa más tenaz.",
+  "improvements": [
+    {
+      "title": "No miras la amenaza del rival antes de mover",
+      "symptom": "19 jugadas permitieron mate y 45 perdieron material en 1418 jugadas. Los cuatro momentos más caros de la muestra son de este tipo.",
+      "cause": "Te concentras en tu plan o en lo que capturas y no te preguntas qué cambió con la última jugada del rival.",
+      "principle": "Tras cada jugada rival pregúntate: ¿qué ataca ahora y qué línea abrió? Revisa jaques, capturas y amenazas de ambos bandos.",
+      "examples": [
+        {"game": "scoots92", "move_number": 19, "color": "white", "text": "Ibas +11,3. La dama en g7, apoyada por la torre de g8, amenazaba Qxg2#. Tras 19.exf5?? llegó el mate. Bastaba 19.Bf3, que defiende g2 y mantiene una ventaja decisiva."},
+        {"game": "Scrabborn", "move_number": 9, "color": "white", "text": "El rival jugó …d5: ataca tu alfil de c4 y abre la diagonal c8–g4 contra tu dama. Con 9.exd5?? y …Bxg4 pierdes la dama. Lo correcto era 9.Qxg7, que gana un peón y ataca la torre de h8."}
+      ],
+      "checklist": {
+        "title": "La rutina de 3 pasos antes de cada jugada",
+        "steps": [
+          {"title": "Jaques", "text": "¿Qué jaques tiene él y cuáles tengo yo?"},
+          {"title": "Capturas", "text": "¿Qué puede capturar y qué dejo colgado con mi jugada?"},
+          {"title": "Amenazas", "text": "¿Qué ataca su última jugada y qué línea abrió?"}
+        ],
+        "note": "Aplícala sobre todo cuando vas ganando y la jugada \"obvia\" es una captura o un jaque: 8 de tus 10 momentos más caros fueron de ese tipo."
+      }
+    },
+    {
+      "title": "No rematas las partidas ganadas",
+      "symptom": "16 partidas en las que llegaste a ≥ 80 % y no ganaste. Con ventaja cometes 14,9 errores graves por 100 jugadas (16,3 contra humanos). Perdiste 8 partidas por tiempo; 7 de ellas estaban ganadas.",
+      "cause": "Cuando vas ganando te relajas, cambias piezas sin calcular y gastas reloj. En 5 minutos sin incremento, eso se paga.",
+      "principle": "Ganando por material: cambia piezas. Ganando por ataque: no cambies damas. En ambos casos, mira antes los jaques del rival y juega rápido lo simple.",
+      "examples": [
+        {"game": "vivi2777", "move_number": 19, "color": "white", "text": "Ibas +13,0 con un ataque contra el rey. Con 19.Qxe7+?? Kxe7 cambiaste damas y el ataque desapareció. Con 19.Be6+! Kd8 20.Bxc7+ Qxc7 21.Qxf6+ recuperabas material con ventaja decisiva. Perdiste por tiempo."},
+        {"game": "Cashibaraya", "move_number": 35, "color": "black", "text": "Ibas −5,1 (a tu favor). El peón de f6 encierra a tu rey. 35…h5?? permitía mate en 4 (Rg1, Bd5+, Rxd5, Re5…). Con 35…Kg8 conservabas la ventaja. También perdiste por tiempo."}
+      ]
+    },
+    {
+      "title": "Con negras, el 1.e4 e5 te cuesta caro",
+      "symptom": "En 13 partidas con negras tras 1.e4 e5: puntaje 30,8 % (4-0-9) y 16,3 errores graves por 100 jugadas solo en la apertura. En tus otras 7 partidas con negras el puntaje sube a 57,1 % y los errores bajan a 7,5.",
+      "cause": "Las aperturas abiertas atacan piezas desde muy temprano y respondes \"ojo por ojo\" sin ver la táctica del rival.",
+      "principle": "Desarrolla y enroca antes de lanzar jaques. Si te atacan dos piezas a la vez, busca la jugada que salve una y proteja la otra.",
+      "examples": [
+        {"game": "Wvy3l", "move_number": 9, "color": "black", "text": "La dama de e4 ataca a la vez tu alfil de d4 y tu caballo de d5. 9…Bxf2+?? entrega el alfil sin compensación. Con 9…Nb4! salvas el caballo y, si 10.Qxd4??, Nc2+ da doble ataque a rey y dama. También perdiste por tiempo."}
+      ]
+    }
+  ],
+  "opening_notes": [
+    "Con blancas, sigue con 1.e4 (29 de 30 partidas) y aprende 6–8 jugadas de un sistema contra 1…e5: Nf3, Bc4, O-O, d3. Vigila f7/f2 y la diagonal c8–g4.",
+    "Con negras, sigue con 1…e5 pero con un esquema fijo: …Nc6, …Nf6, …Bc5 o …Be7, enroque. Nada de jaques ni capturas de alfil en f2 antes de enrocar."
+  ],
+  "plan": [
+    {"task": "Rutina de revisión antes de mover (jaques, capturas, amenazas) · 15 min/día de tácticas", "metric": "Mates permitidos en 20 partidas", "now": 7.6, "goal": 4, "label": "hoy 19 en 50 → meta ≤ 4 en 20"},
+    {"task": "Convertir posiciones ganadas: reproduce los FEN de vivi2777, scoots92, Cashibaraya y Scrabborn contra el motor", "metric": "Errores graves con ventaja / 100", "now": 14.9, "goal": 12, "label": "hoy 14,9 → meta < 12"},
+    {"task": "Reloj: 10 min o 5+5 con incremento en lugar de 5+0; ganando por pieza, cambia y juega rápido", "metric": "Derrotas por tiempo en 20 partidas", "now": 3.2, "goal": 1, "label": "hoy 8 en 50 → meta 0–1 en 20"},
+    {"task": "Esquema fijo con negras ante 1.e4 e5: …Nc6, …Nf6, …Bc5/Be7, enroque; repasa 9…Nb4 de Wvy3l", "metric": "Errores graves en apertura (negras, 1.e4 e5)", "now": 16.3, "goal": 10, "label": "hoy 16,3 → meta < 10"},
+    {"task": "Volver a medir con 20–30 partidas nuevas (idealmente con reloj) y comparar con este reporte", "metric": "Errores graves por 100 jugadas", "now": 12.1, "goal": 10, "label": "hoy 12,1 → meta < 10"}
+  ],
+  "warnings": [
+    {"title": "Verificación", "text": "Los ejemplos de scoots92 y Wvy3l se recomprobaron a profundidad 18 y confirman la jugada recomendada."}
+  ]
+}

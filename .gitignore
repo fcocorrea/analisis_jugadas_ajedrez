@@ -3,9 +3,5 @@ __pycache__/
 *.pyc
 engines/
 analysis/*.json
-reports/*
-!reports/.gitkeep
 !analysis/.gitkeep
-pgn/*
-!pgn/.gitkeep
 .claude/settings.local.json
